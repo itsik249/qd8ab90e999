@@ -43,6 +43,7 @@ h2.sec{font-size:15px;color:var(--mut);margin:20px 4px 8px;font-weight:600}
 .ph.col.lg{font-size:18px;font-weight:700;padding:15px 16px;margin:12px 0;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 4px rgba(0,0,0,.07)}
 .ph.col.lg .pl{font-size:22px;margin-left:8px}
 .ph.sm{font-size:13px;font-weight:400;padding:4px 10px;margin:12px 0 6px}
+.ph.sm.col{color:var(--fg)}
 .pb.hide{display:none}
 .para.tp{line-height:1.4;padding:2px 4px}
 .pb.tight .para{line-height:1.45;padding:2px 4px}
@@ -388,7 +389,7 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu()}});
 /* מתג: תג "המשך איפה שהפסקת" בדף הבית. כבוי לבקשת יצחק. ראה PROJECT.md */
-const APP_VERSION='22.12.2026 · 21';
+const APP_VERSION='22.12.2026 · 22';
 const SHOW_RESUME=false;
 function dlg(o){return new Promise(res=>{
   const ov=$('#ovDlg'),box=$('#dlgBox');
